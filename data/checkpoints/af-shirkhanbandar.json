@@ -1,0 +1,17 @@
+{
+  "slug": "shirkhanbandar",
+  "country": "AF",
+  "coords": [
+    37.19092,
+    68.60503
+  ],
+  "source_map_url": "",
+  "visa_on_arrival": true,
+  "name": {
+    "local": [
+      "شیرخان بندر"
+    ],
+    "ja": "シェルハンバンダル",
+    "en": "Shir Khan Bandar"
+  }
+}

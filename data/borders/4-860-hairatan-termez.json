@@ -1,0 +1,40 @@
+{
+  "id": "4-860-hairatan-termez",
+  "countries": [
+    "AF",
+    "UZ"
+  ],
+  "checkpoints": {
+    "AF": "hairatan",
+    "UZ": "termez"
+  },
+  "transport_style": {
+    "AF": "transfer",
+    "UZ": "transfer"
+  },
+  "status": "open",
+  "status_updated": "2026-12-27",
+  "difficulty": {
+    "AF": null,
+    "UZ": 2
+  },
+  "difficulty_source": "editor",
+  "i18n": {
+    "ja": {
+      "hint_from": {
+        "AF": "マザーリシャリーフから乗合タクシーで移動。\n日本人はウズベキスタンのビザ免除。\n\nウズベキスタン側で念入りな荷物検査あり。\nサプリメントなど特に医薬品が厳しいので、説明できるようにしたほうが良い。",
+        "UZ": "アライバルビザはなし。\nテルメズから国境まではタクシーで移動。\n\nアフガニスタンからはマザーリシャリーフ行きの乗合タクシーがある。\n\n地元の人は「Ayritom(アイリトム)」と呼ぶこともある。"
+      },
+      "trivia": "Termez側は、案内によっては「Ayritom(アイリトム)」の名前でも紹介される。",
+      "status_note": ""
+    },
+    "en": {
+      "hint_from": {
+        "AF": "",
+        "UZ": ""
+      },
+      "trivia": "",
+      "status_note": ""
+    }
+  }
+}

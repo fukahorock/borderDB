@@ -1,0 +1,17 @@
+{
+  "slug": "hairatan",
+  "country": "AF",
+  "coords": [
+    37.2237,
+    67.42832
+  ],
+  "source_map_url": "",
+  "visa_on_arrival": false,
+  "name": {
+    "local": [
+      "حیرتان"
+    ],
+    "ja": "ハイラタン",
+    "en": "Hairatan"
+  }
+}

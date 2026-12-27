@@ -1,0 +1,40 @@
+{
+  "id": "156-417-irkeshtam-irkeshtam",
+  "countries": [
+    "CN",
+    "KG"
+  ],
+  "checkpoints": {
+    "CN": "irkeshtam",
+    "KG": "irkeshtam"
+  },
+  "transport_style": {
+    "CN": "through",
+    "KG": "through"
+  },
+  "status": "open",
+  "status_updated": "2026-12-27",
+  "difficulty": {
+    "CN": 2,
+    "KG": 2
+  },
+  "difficulty_source": "editor",
+  "i18n": {
+    "ja": {
+      "hint_from": {
+        "CN": "週1でカシュガルからオシュ行きの国際バスあり。\n月曜の午前10時頃発。到着は日付超える場合もある。",
+        "KG": "毎週木曜日にオシュからカシュガル行きのバスあり。\nキルギス時間9:00出発。"
+      },
+      "trivia": "中国側は北京時間を使用。\n中国側は「烏恰(ウルグチャット)」と呼ばれる場合あり。",
+      "status_note": ""
+    },
+    "en": {
+      "hint_from": {
+        "CN": "",
+        "KG": ""
+      },
+      "trivia": "",
+      "status_note": ""
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "4-586-spinboldak-chaman",
+  "countries": [
+    "AF",
+    "PK"
+  ],
+  "checkpoints": {
+    "AF": "spinboldak",
+    "PK": "chaman"
+  },
+  "transport_style": {
+    "AF": null,
+    "PK": null
+  },
+  "status": "closed",
+  "status_updated": "2026-12-27",
+  "difficulty": {
+    "AF": null,
+    "PK": null
+  },
+  "difficulty_source": "editor",
+  "i18n": {
+    "ja": {
+      "hint_from": {
+        "AF": "現在閉鎖中。",
+        "PK": "現在閉鎖中。"
+      },
+      "trivia": "",
+      "status_note": ""
+    },
+    "en": {
+      "hint_from": {
+        "AF": "",
+        "PK": ""
+      },
+      "trivia": "",
+      "status_note": ""
+    }
+  }
+}

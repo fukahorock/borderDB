@@ -1,0 +1,40 @@
+{
+  "id": "4-586-torkham-torkham",
+  "countries": [
+    "AF",
+    "PK"
+  ],
+  "checkpoints": {
+    "AF": "torkham",
+    "PK": "torkham"
+  },
+  "transport_style": {
+    "AF": null,
+    "PK": null
+  },
+  "status": "closed",
+  "status_updated": "2026-12-27",
+  "difficulty": {
+    "AF": null,
+    "PK": null
+  },
+  "difficulty_source": "editor",
+  "i18n": {
+    "ja": {
+      "hint_from": {
+        "AF": "現在パキスタンから帰国するアフガン難民のみ利用可能。",
+        "PK": "現在パキスタンから帰国するアフガン難民のみ利用可能。"
+      },
+      "trivia": "",
+      "status_note": ""
+    },
+    "en": {
+      "hint_from": {
+        "AF": "",
+        "PK": ""
+      },
+      "trivia": "",
+      "status_note": ""
+    }
+  }
+}

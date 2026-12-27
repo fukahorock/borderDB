@@ -1,0 +1,17 @@
+{
+  "slug": "torkham",
+  "country": "PK",
+  "coords": [
+    34.12096,
+    71.09625
+  ],
+  "source_map_url": "",
+  "visa_on_arrival": false,
+  "name": {
+    "local": [
+      "تورخم"
+    ],
+    "ja": "トルハム",
+    "en": "Torkham"
+  }
+}

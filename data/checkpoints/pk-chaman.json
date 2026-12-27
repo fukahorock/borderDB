@@ -1,0 +1,17 @@
+{
+  "slug": "chaman",
+  "country": "PK",
+  "coords": [
+    30.95129,
+    66.44048
+  ],
+  "source_map_url": "",
+  "visa_on_arrival": null,
+  "name": {
+    "local": [
+      "چمن"
+    ],
+    "ja": "チャマン",
+    "en": "Chaman"
+  }
+}

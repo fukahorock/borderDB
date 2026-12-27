@@ -1,0 +1,17 @@
+{
+  "slug": "termez",
+  "country": "UZ",
+  "coords": [
+    37.23767,
+    67.42258
+  ],
+  "source_map_url": "",
+  "visa_on_arrival": null,
+  "name": {
+    "local": [
+      "Termiz"
+    ],
+    "ja": "テルメズ",
+    "en": "Termez"
+  }
+}

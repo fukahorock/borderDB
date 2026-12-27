@@ -1,0 +1,40 @@
+{
+  "id": "4-762-shegnan-tem",
+  "countries": [
+    "AF",
+    "TJ"
+  ],
+  "checkpoints": {
+    "AF": "shegnan",
+    "TJ": "tem"
+  },
+  "transport_style": {
+    "AF": null,
+    "TJ": null
+  },
+  "status": "closed",
+  "status_updated": "2026-12-27",
+  "difficulty": {
+    "AF": null,
+    "TJ": null
+  },
+  "difficulty_source": "editor",
+  "i18n": {
+    "ja": {
+      "hint_from": {
+        "AF": "過去に外国人ツアーの通過報告あり。現在は外国人不可。",
+        "TJ": "過去に外国人ツアーの通過報告あり。現在は外国人不可。"
+      },
+      "trivia": "ホログの近くでパンジ川を越える国境です。地元の人の行き来と商用に使われ、外国人旅行者は通れないとされています。Tem側は、案内によっては「Khorog(ホログ)」の名前でも紹介される。",
+      "status_note": ""
+    },
+    "en": {
+      "hint_from": {
+        "AF": "",
+        "TJ": ""
+      },
+      "trivia": "",
+      "status_note": ""
+    }
+  }
+}

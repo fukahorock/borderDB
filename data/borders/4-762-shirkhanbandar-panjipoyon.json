@@ -1,0 +1,40 @@
+{
+  "id": "4-762-shirkhanbandar-panjipoyon",
+  "countries": [
+    "AF",
+    "TJ"
+  ],
+  "checkpoints": {
+    "AF": "shirkhanbandar",
+    "TJ": "panjipoyon"
+  },
+  "transport_style": {
+    "AF": null,
+    "TJ": "transfer"
+  },
+  "status": "open",
+  "status_updated": "2026-12-27",
+  "difficulty": {
+    "AF": null,
+    "TJ": 3
+  },
+  "difficulty_source": "editor",
+  "i18n": {
+    "ja": {
+      "hint_from": {
+        "AF": "通過実績不明",
+        "TJ": "タジキスタン側のゲートで旅券を見せたあと、車かバンに乗り換えて橋を渡ります。\n\nアフガニスタンのビザは国境で取得可能。\n昼の礼拝の時間は銀行が1時間ほど閉まることがある。\n\n最寄りの町はクンドゥーズ。"
+      },
+      "trivia": "パンジ川にかかる橋で結ばれ、ドゥシャンベとクンドゥーズの間の移動に使われます。アフガニスタンとタジキスタンの間で、外国人に開いているのはここだけとされています。",
+      "status_note": ""
+    },
+    "en": {
+      "hint_from": {
+        "AF": "",
+        "TJ": ""
+      },
+      "trivia": "",
+      "status_note": ""
+    }
+  }
+}

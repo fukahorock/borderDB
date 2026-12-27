@@ -1,0 +1,17 @@
+{
+  "slug": "karasu",
+  "country": "CN",
+  "coords": [
+    38.19412,
+    74.92459
+  ],
+  "source_map_url": "",
+  "visa_on_arrival": null,
+  "name": {
+    "local": [
+      "卡拉苏口岸"
+    ],
+    "ja": "カラス",
+    "en": "Karasu"
+  }
+}

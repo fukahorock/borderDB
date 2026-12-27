@@ -1,0 +1,17 @@
+{
+  "slug": "kulma",
+  "country": "TJ",
+  "coords": [
+    38.14959,
+    74.80089
+  ],
+  "source_map_url": "",
+  "visa_on_arrival": null,
+  "name": {
+    "local": [
+      "Кулма"
+    ],
+    "ja": "クルマ峠",
+    "en": "Kulma"
+  }
+}

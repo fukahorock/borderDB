@@ -1,0 +1,40 @@
+{
+  "id": "4-795-torghundi-serhetabat",
+  "countries": [
+    "AF",
+    "TM"
+  ],
+  "checkpoints": {
+    "AF": "torghundi",
+    "TM": "serhetabat"
+  },
+  "transport_style": {
+    "AF": "transfer",
+    "TM": null
+  },
+  "status": "open",
+  "status_updated": "2026-12-27",
+  "difficulty": {
+    "AF": 3,
+    "TM": null
+  },
+  "difficulty_source": "editor",
+  "i18n": {
+    "ja": {
+      "hint_from": {
+        "AF": "トルクメニスタンの旅行会社を利用して、招待状とビザ取得が必須。（迎えの手配が必要）\nヘラートからタクシーでトルグンディへ行き、国境を超えてトルクメニスタン側で旅行会社に迎えてもらう形式。",
+        "TM": "アライバルビザ取得不可。事前に紙のビザを取得しておく必要がある。"
+      },
+      "trivia": "ヘラートの北にある、アフガニスタンとトルクメニスタンを結ぶ国境です。以前はこの国境を通る招待状の申請が却下されることが多かったものの、2026年には承認された例があるとされています。開いている時間は8時から18時ごろで、昼休みがあるようです。",
+      "status_note": ""
+    },
+    "en": {
+      "hint_from": {
+        "AF": "",
+        "TM": ""
+      },
+      "trivia": "",
+      "status_note": ""
+    }
+  }
+}

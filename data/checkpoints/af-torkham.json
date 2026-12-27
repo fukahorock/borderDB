@@ -1,0 +1,17 @@
+{
+  "slug": "torkham",
+  "country": "AF",
+  "coords": [
+    34.12353,
+    71.09233
+  ],
+  "source_map_url": "",
+  "visa_on_arrival": false,
+  "name": {
+    "local": [
+      "تورخم"
+    ],
+    "ja": "トルハム",
+    "en": "Torkham"
+  }
+}
