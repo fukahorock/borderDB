@@ -18,7 +18,10 @@ export default async function TopPage({ params }: PageProps<"/[locale]">) {
   ]);
   const recentBorders = sortByRecentlyUpdated(borders).slice(0, 3);
 
-  const randomEntries: RandomEntry[] = directions.map((d) => ({
+  // 「次はここを旅してみない？」には、閉鎖中の国境を出さない（国境ページ自体は閉鎖でも残る）
+  const randomEntries: RandomEntry[] = directions
+    .filter((d) => d.border.status !== "closed")
+    .map((d) => ({
     href: `/${locale}/${d.from.toLowerCase()}-to-${d.to.toLowerCase()}/${
       d.border.checkpoints[d.from].slug
     }-${d.border.checkpoints[d.to].slug}`,
