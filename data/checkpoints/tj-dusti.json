@@ -1,0 +1,15 @@
+{
+  "slug": "dusti",
+  "country": "TJ",
+  "coords": [
+    38.505023,
+    68.110047
+  ],
+  "source_map_url": "",
+  "visa_on_arrival": false,
+  "name": {
+    "local": [],
+    "ja": "ドゥスティ",
+    "en": "Dusti"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "762-860-sarazm-jartepa",
+  "countries": [
+    "TJ",
+    "UZ"
+  ],
+  "checkpoints": {
+    "TJ": "sarazm",
+    "UZ": "jartepa"
+  },
+  "transport_style": {
+    "TJ": "transfer",
+    "UZ": "transfer"
+  },
+  "status": "open",
+  "status_updated": "2026-12-28",
+  "difficulty": {
+    "TJ": 2,
+    "UZ": 2
+  },
+  "difficulty_source": "editor",
+  "i18n": {
+    "ja": {
+      "hint_from": {
+        "TJ": "ペンジケントからサラズムまでの乗合タクシー有り。 ウズベキスタン側も国境を超えた先で、サマルカンドへの乗合タクシー有り。 日本人はビザ免除で入国可。 それ以外の国籍の場合、ビザは陸路で取得不可（アライバルビザはドゥシャンベ国際空港のみ）",
+        "UZ": "サマルカンドからの乗合タクシーあり。 タジキスタン側もペンジケントへの乗合タクシーあり。 日本人はウズベキスタンにビザ免除で入国可能。 それ以外の国籍の場合、事前に取得が必要。（アライバルビザはタシケント空港のみ）"
+      },
+      "trivia": "",
+      "status_note": ""
+    },
+    "en": {
+      "hint_from": {
+        "TJ": "",
+        "UZ": ""
+      },
+      "trivia": "",
+      "status_note": ""
+    }
+  }
+}

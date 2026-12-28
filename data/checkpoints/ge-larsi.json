@@ -1,0 +1,17 @@
+{
+  "slug": "larsi",
+  "country": "GE",
+  "coords": [
+    42.740841,
+    44.6270277
+  ],
+  "source_map_url": "",
+  "visa_on_arrival": true,
+  "name": {
+    "local": [
+      "ლარსი"
+    ],
+    "ja": "ラーシ",
+    "en": "Larsi"
+  }
+}

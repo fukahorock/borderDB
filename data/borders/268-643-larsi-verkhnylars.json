@@ -1,0 +1,40 @@
+{
+  "id": "268-643-larsi-verkhnylars",
+  "countries": [
+    "GE",
+    "RU"
+  ],
+  "checkpoints": {
+    "GE": "larsi",
+    "RU": "verkhnylars"
+  },
+  "transport_style": {
+    "GE": "through",
+    "RU": "through"
+  },
+  "status": "open",
+  "status_updated": "2026-12-28",
+  "difficulty": {
+    "GE": 1,
+    "RU": 1
+  },
+  "difficulty_source": "editor",
+  "i18n": {
+    "ja": {
+      "hint_from": {
+        "GE": "トビリシ-ウラジカフカス間のマルシュルートカ有り。 ロシアのアライバルビザは取得不可。 冬季は雪のため通行できないときがあります。",
+        "RU": "ウラジカフカス-トビリシ間のマルシュルートカ有り。 冬季は雪のため通行できないときがあります。 ジョージア入国時に補償3万ラリ以上の医療・傷害保険が必要。 （オンライン保険、カード付帯どちらも可能。ジョージア語か英文での証明書が必要）"
+      },
+      "trivia": "",
+      "status_note": ""
+    },
+    "en": {
+      "hint_from": {
+        "GE": "",
+        "RU": ""
+      },
+      "trivia": "",
+      "status_note": ""
+    }
+  }
+}

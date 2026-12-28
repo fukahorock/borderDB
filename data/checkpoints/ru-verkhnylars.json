@@ -1,0 +1,17 @@
+{
+  "slug": "verkhnylars",
+  "country": "RU",
+  "coords": [
+    42.7543645,
+    44.62884105
+  ],
+  "source_map_url": "",
+  "visa_on_arrival": false,
+  "name": {
+    "local": [
+      "Верхний Ларс"
+    ],
+    "ja": "ヴェルフニーラルス",
+    "en": "Verkhny Lars"
+  }
+}
