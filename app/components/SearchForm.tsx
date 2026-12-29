@@ -3,6 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useMemo, useState } from "react";
 import { countryLabel } from "@/lib/countries";
+import { groupByRegion } from "@/lib/regions";
 
 interface SearchFormProps {
   fromToMap: Record<string, string[]>;
@@ -22,12 +23,15 @@ export function SearchForm({
   size = "md",
 }: SearchFormProps) {
   const router = useRouter();
-  const fromOptions = useMemo(() => Object.keys(fromToMap).sort(), [fromToMap]);
+  const fromGroups = useMemo(() => groupByRegion(Object.keys(fromToMap)), [fromToMap]);
 
   const [from, setFrom] = useState(initialFrom);
   const [to, setTo] = useState(initialTo);
 
-  const toOptions = from ? (fromToMap[from] ?? []) : [];
+  const toGroups = useMemo(
+    () => groupByRegion(from ? (fromToMap[from] ?? []) : []),
+    [from, fromToMap],
+  );
 
   function handleFromChange(value: string) {
     setFrom(value);
@@ -75,10 +79,14 @@ export function SearchForm({
           className={selectClass}
         >
           <option value="">選択してください</option>
-          {fromOptions.map((code) => (
-            <option key={code} value={code}>
-              {countryLabel(code)}
-            </option>
+          {fromGroups.map((group) => (
+            <optgroup key={group.region} label={group.region}>
+              {group.codes.map((code) => (
+                <option key={code} value={code}>
+                  {countryLabel(code)}
+                </option>
+              ))}
+            </optgroup>
           ))}
         </select>
       </label>
@@ -107,10 +115,14 @@ export function SearchForm({
           className={`${selectClass} disabled:bg-slate-100 disabled:text-slate-400 dark:disabled:bg-slate-900 dark:disabled:text-slate-500`}
         >
           <option value="">選択してください</option>
-          {toOptions.map((code) => (
-            <option key={code} value={code}>
-              {countryLabel(code)}
-            </option>
+          {toGroups.map((group) => (
+            <optgroup key={group.region} label={group.region}>
+              {group.codes.map((code) => (
+                <option key={code} value={code}>
+                  {countryLabel(code)}
+                </option>
+              ))}
+            </optgroup>
           ))}
         </select>
       </label>
