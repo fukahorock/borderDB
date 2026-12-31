@@ -9,21 +9,21 @@
     "VN": "hatien"
   },
   "transport_style": {
-    "KH": null,
+    "KH": "through",
     "VN": null
   },
   "status": "open",
   "status_updated": "2025-03-01",
   "difficulty": {
-    "KH": null,
+    "KH": 1,
     "VN": null
   },
   "difficulty_source": "editor",
   "i18n": {
     "ja": {
       "hint_from": {
-        "KH": "",
-        "VN": "カンポットからバス"
+        "KH": "カンポットやシアヌークビル、ケップなど周辺の年からのバスあり。\n\nホーチミンやカントーなど、別としにいく場合はハティエンバスターミナルで乗り換え。",
+        "VN": "カンボジアVOAあり。\n30日観光ビザで、目安は30米ドル現金＋証明写真。"
       },
       "trivia": "",
       "status_note": ""

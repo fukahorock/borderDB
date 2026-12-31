@@ -9,21 +9,21 @@
     "KR": "busan"
   },
   "transport_style": {
-    "JP": null,
-    "KR": null
+    "JP": "through",
+    "KR": "through"
   },
   "status": "open",
   "status_updated": "",
   "difficulty": {
-    "JP": null,
-    "KR": null
+    "JP": 1,
+    "KR": 1
   },
   "difficulty_source": "editor",
   "i18n": {
     "ja": {
       "hint_from": {
-        "JP": "釜山（韓国）行き。対馬南部、約2時間",
-        "KR": "博多、下関、大阪、対馬（比田勝・厳原）（日本）行き。IN限定"
+        "JP": "釜山（韓国）行きのみ。\n約2時間。",
+        "KR": "以下へいくフェリーがあります\n・博多\n・下関\n・大阪\n・対馬（比田勝・厳原）"
       },
       "trivia": "",
       "status_note": ""

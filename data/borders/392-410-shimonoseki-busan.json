@@ -9,21 +9,21 @@
     "KR": "busan"
   },
   "transport_style": {
-    "JP": null,
-    "KR": null
+    "JP": "through",
+    "KR": "through"
   },
   "status": "open",
   "status_updated": "",
   "difficulty": {
-    "JP": null,
-    "KR": null
+    "JP": 1,
+    "KR": 1
   },
   "difficulty_source": "editor",
   "i18n": {
     "ja": {
       "hint_from": {
-        "JP": "釜山（韓国）行き。関釜フェリー、約12時間夜行",
-        "KR": "博多、下関、大阪、対馬（比田勝・厳原）（日本）行き。IN限定"
+        "JP": "釜山（韓国）行きの夜行フェリーあり。\nビザ免除国籍は原則K-ETAを事前取得必須。",
+        "KR": "博多、下関、大阪、対馬（比田勝・厳原）行きのフェリー有り。\n\n日本はVOA制度なし。\n免除のない国籍の場合、eVISAか大使館で取得必須。"
       },
       "trivia": "",
       "status_note": ""

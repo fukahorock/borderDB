@@ -5,7 +5,9 @@
   "source_map_url": "https://www.google.com/maps/search/?api=1&query=Shimonoseki%20Port%20JP",
   "visa_on_arrival": null,
   "name": {
-    "local": [],
+    "local": [
+      "下関港"
+    ],
     "ja": "下関港",
     "en": "Shimonoseki Port"
   }

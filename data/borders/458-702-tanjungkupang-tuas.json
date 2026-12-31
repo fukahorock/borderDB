@@ -9,21 +9,21 @@
     "SG": "tuas"
   },
   "transport_style": {
-    "MY": null,
-    "SG": null
+    "MY": "through",
+    "SG": "through"
   },
   "status": "open",
   "status_updated": "2018-03-01",
   "difficulty": {
-    "MY": null,
-    "SG": null
+    "MY": 1,
+    "SG": 1
   },
   "difficulty_source": "editor",
   "i18n": {
     "ja": {
       "hint_from": {
-        "MY": "",
-        "SG": "クアラルンプールからバス"
+        "MY": "KL、JB、マラッカなど各所からシンガポールへのバスあり。\nCauseway Linkを経由するバスもあるので要確認。",
+        "SG": ""
       },
       "trivia": "",
       "status_note": ""

@@ -9,21 +9,21 @@
     "KR": "incheon"
   },
   "transport_style": {
-    "CN": null,
-    "KR": null
+    "CN": "through",
+    "KR": "through"
   },
   "status": "open",
-  "status_updated": "",
+  "status_updated": "2026-12-31",
   "difficulty": {
-    "CN": null,
-    "KR": null
+    "CN": 1,
+    "KR": 1
   },
   "difficulty_source": "editor",
   "i18n": {
     "ja": {
       "hint_from": {
-        "CN": "仁川（韓国）行き。約18時間",
-        "KR": "丹東・大連・営口・秦皇島・煙台・石島・天津・威海・青島・連雲港（中国）行き。中国各地行きが集結するハブ港"
+        "CN": "仁川（韓国）行き夜行フェリーあり。",
+        "KR": "以下の場所へのフェリーあり。\n・丹東\n・大連\n・営口\n・秦皇島\n・煙台\n・石島\n・天津\n・威海\n・青島\n・連雲港\n\n中国各地行きが集結するハブ港。"
       },
       "trivia": "",
       "status_note": ""

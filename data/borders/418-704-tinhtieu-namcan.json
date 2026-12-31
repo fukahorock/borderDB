@@ -9,20 +9,20 @@
     "VN": "namcan"
   },
   "transport_style": {
-    "LA": null,
+    "LA": "through",
     "VN": null
   },
   "status": "needs_verification",
   "status_updated": "",
   "difficulty": {
-    "LA": null,
+    "LA": 1,
     "VN": null
   },
   "difficulty_source": "editor",
   "i18n": {
     "ja": {
       "hint_from": {
-        "LA": "LA→VN推奨。ポーンサワンからヴィンへ。約400km12時間",
+        "LA": "ポーンサワンからヴィンへいくバスあり。\n早朝発、夕方到着。約400km12時間",
         "VN": ""
       },
       "trivia": "",

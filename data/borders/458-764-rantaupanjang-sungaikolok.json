@@ -9,21 +9,21 @@
     "TH": "sungaikolok"
   },
   "transport_style": {
-    "MY": null,
-    "TH": null
+    "MY": "transfer",
+    "TH": "transfer"
   },
   "status": "open",
-  "status_updated": "2018-03-01",
+  "status_updated": "2026-12-31",
   "difficulty": {
-    "MY": null,
-    "TH": null
+    "MY": 1,
+    "TH": 1
   },
   "difficulty_source": "editor",
   "i18n": {
     "ja": {
       "hint_from": {
-        "MY": "ナラティワートからスンガイコロクへバスで、あとは徒歩",
-        "TH": ""
+        "MY": "コタバルからRantau Panjang行きのバスあり。\n\nタイ入国後ソンテウやバイタクはたくさんあります。\n別の場所へ乗り継ぐ場合はバスターミナルへ行くのが良い。\n\n入国当日までにTDACを申請しておくこと。",
+        "TH": "ナラティワートから国境までのソンテウあり。\n\nスンガイコロク駅からは歩ける距離。\n国境を超えたあとはコタバル行きのバスがあります。\n\n入国当日までにMDACを申請しておくこと。"
       },
       "trivia": "",
       "status_note": ""
