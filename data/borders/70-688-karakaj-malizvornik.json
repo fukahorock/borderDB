@@ -1,0 +1,40 @@
+{
+  "id": "70-688-karakaj-malizvornik",
+  "countries": [
+    "BA",
+    "RS"
+  ],
+  "checkpoints": {
+    "BA": "karakaj",
+    "RS": "malizvornik"
+  },
+  "transport_style": {
+    "BA": "through",
+    "RS": "through"
+  },
+  "status": "open",
+  "status_updated": "2026-12-31",
+  "difficulty": {
+    "BA": 1,
+    "RS": 1
+  },
+  "difficulty_source": "editor",
+  "i18n": {
+    "ja": {
+      "hint_from": {
+        "BA": "日本人はビザ免除。\n\nサラエヴォ-ベオグラード間のバスがここを経由する。",
+        "RS": "日本人はビザ免除。\n\nベオグラード-サラエヴォ間のバスがここを経由する。"
+      },
+      "trivia": "ドリナ川にかかる橋の国境。",
+      "status_note": ""
+    },
+    "en": {
+      "hint_from": {
+        "BA": "",
+        "RS": ""
+      },
+      "trivia": "",
+      "status_note": ""
+    }
+  }
+}

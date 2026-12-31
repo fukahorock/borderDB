@@ -1,0 +1,17 @@
+{
+  "slug": "malizvornik",
+  "country": "RS",
+  "coords": [
+    44.40364036,
+    19.126246
+  ],
+  "source_map_url": "",
+  "visa_on_arrival": null,
+  "name": {
+    "local": [
+      "Мали Зворник"
+    ],
+    "ja": "マリ・ズヴォルニク",
+    "en": "Mali Zvornik"
+  }
+}

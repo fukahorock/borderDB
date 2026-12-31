@@ -1,0 +1,17 @@
+{
+  "slug": "narva1",
+  "country": "EE",
+  "coords": [
+    59.37645356,
+    28.19732232
+  ],
+  "source_map_url": "",
+  "visa_on_arrival": null,
+  "name": {
+    "local": [
+      "Narva-1"
+    ],
+    "ja": "ナルヴァ-1",
+    "en": "Narva-1"
+  }
+}

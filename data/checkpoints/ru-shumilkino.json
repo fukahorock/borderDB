@@ -1,0 +1,17 @@
+{
+  "slug": "shumilkino",
+  "country": "RU",
+  "coords": [
+    57.64454794,
+    27.38747632
+  ],
+  "source_map_url": "",
+  "visa_on_arrival": null,
+  "name": {
+    "local": [
+      "Шумилкино"
+    ],
+    "ja": "シュミルキノ",
+    "en": "Shumilkino"
+  }
+}

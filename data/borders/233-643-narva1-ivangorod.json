@@ -1,0 +1,40 @@
+{
+  "id": "233-643-narva1-ivangorod",
+  "countries": [
+    "EE",
+    "RU"
+  ],
+  "checkpoints": {
+    "EE": "narva1",
+    "RU": "ivangorod"
+  },
+  "transport_style": {
+    "EE": "transfer",
+    "RU": null
+  },
+  "status": "closed",
+  "status_updated": "2026-12-31",
+  "difficulty": {
+    "EE": null,
+    "RU": null
+  },
+  "difficulty_source": "editor",
+  "i18n": {
+    "ja": {
+      "hint_from": {
+        "EE": "【AI収集・行き方は未確認】\n閉鎖前の2025年9月に歩いて越えた旅行者の例では、タリンを朝6時台に出るバスでナルヴァへ行き、エストニアを出国するまで外の列で約5時間待ったという。\nそのあとロシア側まで約800メートル歩き、ロシア側の審査は5分ほどで、さらに1キロほど歩いてサンクトペテルブルク行きのバスに乗り継いだという。",
+        "RU": ""
+      },
+      "trivia": "",
+      "status_note": ""
+    },
+    "en": {
+      "hint_from": {
+        "EE": "",
+        "RU": ""
+      },
+      "trivia": "",
+      "status_note": ""
+    }
+  }
+}

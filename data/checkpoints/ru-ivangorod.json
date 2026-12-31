@@ -1,0 +1,17 @@
+{
+  "slug": "ivangorod",
+  "country": "RU",
+  "coords": [
+    59.37666588,
+    28.20754677
+  ],
+  "source_map_url": "",
+  "visa_on_arrival": null,
+  "name": {
+    "local": [
+      "Ивангород"
+    ],
+    "ja": "イヴァンゴロド",
+    "en": "Ivangorod"
+  }
+}

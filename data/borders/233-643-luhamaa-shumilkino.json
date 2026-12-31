@@ -1,0 +1,40 @@
+{
+  "id": "233-643-luhamaa-shumilkino",
+  "countries": [
+    "EE",
+    "RU"
+  ],
+  "checkpoints": {
+    "EE": "luhamaa",
+    "RU": "shumilkino"
+  },
+  "transport_style": {
+    "EE": null,
+    "RU": null
+  },
+  "status": "closed",
+  "status_updated": "2026-12-31",
+  "difficulty": {
+    "EE": null,
+    "RU": null
+  },
+  "difficulty_source": "editor",
+  "i18n": {
+    "ja": {
+      "hint_from": {
+        "EE": "現在閉鎖中。\n\n【AI収集・行き方は未確認】\n閉鎖前の2017年6月にバイク2台で越えた旅行者の例では、待機場の利用に1人2.5ユーロを払い、両国の検問所の間で約2時間待つなど、全部で5時間ほどかかったという。",
+        "RU": "現在閉鎖中。"
+      },
+      "trivia": "",
+      "status_note": ""
+    },
+    "en": {
+      "hint_from": {
+        "EE": "",
+        "RU": ""
+      },
+      "trivia": "",
+      "status_note": ""
+    }
+  }
+}

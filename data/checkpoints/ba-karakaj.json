@@ -1,0 +1,17 @@
+{
+  "slug": "karakaj",
+  "country": "BA",
+  "coords": [
+    44.40660665,
+    19.12549312
+  ],
+  "source_map_url": "",
+  "visa_on_arrival": null,
+  "name": {
+    "local": [
+      "Каракај"
+    ],
+    "ja": "カラカイ",
+    "en": "Karakaj"
+  }
+}

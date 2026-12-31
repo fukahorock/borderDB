@@ -1,0 +1,40 @@
+{
+  "id": "398-860-zhibekzholy-gishtkuprik",
+  "countries": [
+    "KZ",
+    "UZ"
+  ],
+  "checkpoints": {
+    "KZ": "zhibekzholy",
+    "UZ": "gishtkuprik"
+  },
+  "transport_style": {
+    "KZ": "transfer",
+    "UZ": "transfer"
+  },
+  "status": "open",
+  "status_updated": "2026-12-31",
+  "difficulty": {
+    "KZ": 2,
+    "UZ": 2
+  },
+  "difficulty_source": "editor",
+  "i18n": {
+    "ja": {
+      "hint_from": {
+        "KZ": "日本人はビザ免除。\n\nシムケントのバスターミナルから国境への乗合タクシーあり。\n入国後はタシュケントへの乗合タクシーもある。",
+        "UZ": "日本人はビザ免除。\n\nタシュケント市内から国境方面への市バスあり。\nタシュケント市内から5万スム程度でタクシー移動も可能。"
+      },
+      "trivia": "",
+      "status_note": ""
+    },
+    "en": {
+      "hint_from": {
+        "KZ": "",
+        "UZ": ""
+      },
+      "trivia": "",
+      "status_note": ""
+    }
+  }
+}

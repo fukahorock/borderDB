@@ -1,0 +1,17 @@
+{
+  "slug": "luhamaa",
+  "country": "EE",
+  "coords": [
+    57.64203715,
+    27.37342854
+  ],
+  "source_map_url": "",
+  "visa_on_arrival": null,
+  "name": {
+    "local": [
+      "Luhamaa"
+    ],
+    "ja": "ルハマー",
+    "en": "Luhamaa"
+  }
+}
